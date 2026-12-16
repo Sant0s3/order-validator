@@ -27,15 +27,30 @@ python checks.py
 
 ## Expected Output
 
-Paste the actual output from running `python main.py` here.
+========== ORDER VALIDATION REPORT ==========
+Orders checked: 10
+Valid orders: 5
+Rejected orders: 5
 
-## Debugging Note
+Paid revenue: 399.5
 
-While developing the project, I encountered [describe a real error you experienced].
+Valid orders per status:
+paid : 2
+shipped : 1
+pending : 1
+cancelled : 1
 
-I used [the traceback / breakpoint / Watch panel / Debug Console] to identify the problem.
+Valid orders per size:
+large : 1
+medium : 1
+small : 3
 
-I fixed it by [explain the actual fix].
+Rejected orders:
+B003 : Invalid quantity: 0
+B004 : invalid literal for int() with base 10: 'three'
+B006 : Missing field: price
+B007 : Invalid price: -10
+B008 : Invalid status: refunded.
 
 ## AI Assistance
 
